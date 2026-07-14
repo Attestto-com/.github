@@ -1,0 +1,5 @@
+# Attestto-com organization default funding config.
+# Placed in the Attestto-com/.github repo at .github/FUNDING.yml so a
+# "Sponsor" button appears on every public repo that does not override it.
+# The button only renders once the org has a GitHub Sponsors listing.
+github: [Attestto-com]
